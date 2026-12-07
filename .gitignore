@@ -1,0 +1,6 @@
+# 严禁将未加密的明文简历和盐值配置提交到公开仓库
+src/
+.staticrypt.json
+node_modules/
+.DS_Store
+*.bak
